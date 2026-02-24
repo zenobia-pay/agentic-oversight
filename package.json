@@ -1,0 +1,25 @@
+{
+  "name": "agentic-oversight",
+  "version": "1.0.0",
+  "description": "Autonomous AI agents running on cron to monitor, audit, and advise your business",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "agent:pentest": "curl -X POST http://localhost:8787/run/pentest",
+    "agent:bugs": "curl -X POST http://localhost:8787/run/bug-hunter",
+    "agent:insights": "curl -X POST http://localhost:8787/run/data-insights",
+    "agent:feedback": "curl -X POST http://localhost:8787/run/feedback",
+    "agent:investor": "curl -X POST http://localhost:8787/run/investor",
+    "agent:kpi": "curl -X POST http://localhost:8787/run/kpi"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0",
+    "hono": "^4.7.6"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250214.0",
+    "typescript": "^5.8.2",
+    "wrangler": "^4.0.0"
+  }
+}
